@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Chancellor 👋
 
-<!--
-**chanlanded/chanlanded** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student at Winston-Salem State University  
+💻 Java & Python Developer  
+🚀 Passionate about building efficient, maintainable software  
+📌 Currently seeking Software Engineering Internship opportunities  
 
-Here are some ideas to get you started:
+## Skills
+- Java
+- Python
+- Object-Oriented Programming
+- GUI Development
+- Event-Driven Systems
+- Debugging & Testing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Employee Management System
+- CodeScanner Application
+
